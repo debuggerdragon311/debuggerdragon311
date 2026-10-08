@@ -18,18 +18,17 @@ I read a lot of source code. If I use a tool every day, I usually end up in its 
 Most of my work is developer tooling, CLI utilities, scraping/automation infra and systems software.
 
 ### Projects
-
 #### 1) [fern-core](https://github.com/fern-tui/fern-core)
-TUI framework in pure Zig, built on the Elm Architecture (Model-Update-View). Works on Linux and macOS and renders with raw ANSI. [Why Elm-style over something else?]
+TUI framework in pure Zig, built on the Elm Architecture (Model-Update-View). Works on Linux and macOS and renders with raw ANSI.
 
 #### 2) [mgit](https://github.com/debuggerdragon311/mgit)
-A Git-like version control system in Rust, written without `libgit2`. Covers blobs, trees, commits, index staging and graph traversal. I built it to learn how Git actually stores things. [Which part was harder than expected?]
+A Git-like version control system in Rust, written without `libgit2`. Covers blobs, trees, commits, index staging and graph traversal. I built it to learn how Git actually stores things.
 
 #### 3) [todo](https://github.com/debuggerdragon311/todo)
 A C daemon with no dependencies. It scans your code for `TODO`, `FIXME` and `HACK`, then serves a searchable dashboard on localhost. POSIX sockets, plain JS frontend.
 
 #### 4) [zcm](https://github.com/fern-tui/infra)
-Cache manager for the Zig compiler (`.zig-cache` and `~/.cache/zig`), also pure Zig. Shows how big your caches are and prunes old build artifacts. [How big did yours get?]
+Cache manager for the Zig compiler (`.zig-cache` and `~/.cache/zig`), also pure Zig. Shows how big your caches are and prunes old build artifacts.
 
 
 ### What I Work With
