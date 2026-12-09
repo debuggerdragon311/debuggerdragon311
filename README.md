@@ -27,21 +27,27 @@ A Git-like version control system in Rust, written without `libgit2`. Covers blo
 #### 3) [todo](https://github.com/debuggerdragon311/todo)
 A C daemon with no dependencies. It scans your code for `TODO`, `FIXME` and `HACK`, then serves a searchable dashboard on localhost. POSIX sockets, plain JS frontend.
 
-#### 4) [zcm](https://github.com/fern-tui/infra)
-Cache manager for the Zig compiler (`.zig-cache` and `~/.cache/zig`), also pure Zig. Shows how big your caches are and prunes old build artifacts.
+#### 4) [aerobook](https://github.com/debuggerdragon311/aerobook)
+A Java booking platform that handles inventory locks across flights, hotels, and cargo.
 
 
 ### What I Work With
 
-- **Languages:** Rust, Zig, Go, C, C++, Python
+- **Languages:** Rust, Zig, Go, C, C++, Java, Python
 - **Systems & tooling:** POSIX, OS runtimes, LSP, CLI tools, memory and cache management
 - **Automation & backend:** Playwright, headless scrapers, FastAPI, Go HTTP services, local LLMs (Ollama)
 
 
 ### Right Now
 
-- Reading through `rustc` and `cpython`
-- Implementing `lox` in C.
+- Building **[aerobook](https://github.com/debuggerdragon311/aerobook)**, a Java-based booking & reservation platform handling inventory locks across flights, hotels, and cargo.
+- Implementing `lox` in C and reading through `rustc`.
+
+
+### Writings
+
+I write notes and articles on the tools and internals I explore:
+- **Read online:** [debuggerdragon311.github.io/writings](https://debuggerdragon311.github.io/writings/)
 
 
 ### Freelance
