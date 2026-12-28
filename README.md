@@ -2,61 +2,76 @@
 
 # Soumyajit Bala
 
-**Systems & Tools Engineer**  
-I write CLIs, runtimes and scrapers, mostly in Rust, Zig and Go.
-
-[![Email](https://img.shields.io/badge/Email-soumyajit%40zelkyr.dev-333?style=flat-square&logo=gmail&logoColor=white)](mailto:soumyajit@zelkyr.dev)
-[![Personal](https://img.shields.io/badge/Email-ayushkantibala2020%40gmail.com-333?style=flat-square&logo=gmail&logoColor=white)](mailto:ayushkantibala2020@gmail.com)
+**Systems, Compilers & Infrastructure**  
+Working on language runtimes, developer tooling, and low-level software in C, Rust, Go and Python.
 
 </div>
 
-
 ### About
 
-I read a lot of source code. If I use a tool every day, I usually end up in its repo, and sometimes I rewrite a small version of it to see how it's put together.
+I read a lot of source code. If I use a tool every day, I usually end up digging into its repository, and sometimes I rebuild a small version of it from scratch to understand its memory layout and execution model. Most of my work centers around language runtimes, compiler tooling, build infrastructure, and systems software.
 
-Most of my work is developer tooling, CLI utilities, scraping/automation infra and systems software.
+### Contributions
+
+* **[Forgejo](https://codeberg.org/forgejo)**
+  * [#1837](https://codeberg.org/forgejo/docs/pulls/1837): Fixed Nginx subpath reverse-proxy routing to prevent percent-encoded slashes (`%2F`) from being prematurely decoded into 404 errors, configuring `merge_slashes off` and routing with `$request_uri`.
+  * [#1836](https://codeberg.org/forgejo/docs/pulls/1836): Updated dependency automation configuration and migration paths for Renovate tooling.
+* **[Quaint-Studios/Reia](https://github.com/Quaint-Studios/Reia)**
+  * [#46](https://github.com/Quaint-Studios/Reia/pull/46): Rebuilt GitHub Actions CI workflows for multi-platform Rust GDExtension binary builds and release artifacts.
+* **[phasespace-labs/palinode](https://github.com/phasespace-labs/palinode)**
+  * [#45](https://github.com/phasespace-labs/palinode/pull/45): Replaced shell-reliant `os.system` calls with parameterized `subprocess.run` for safer test execution.
+
+I also follow, test, and participate in discussions and issue triage across editor, language, and runtime projects like Zed, Lapce, and Rux.
 
 ### Projects
+
 #### 1) [fern-core](https://github.com/fern-tui/fern-core)
-TUI framework in pure Zig, built on the Elm Architecture (Model-Update-View). Works on Linux and macOS and renders with raw ANSI.
+An experimental TUI framework written completely from scratch in pure Zig with zero dependencies. It follows the Elm Architecture (Model-Update-View), renders directly with raw ANSI escape sequences, and runs on both Linux and macOS.
 
-#### 2) [mgit](https://github.com/debuggerdragon311/mgit)
-A Git-like version control system in Rust, written without `libgit2`. Covers blobs, trees, commits, index staging and graph traversal. I built it to learn how Git actually stores things.
+#### 2) [todo](https://github.com/debuggerdragon311/todo)
+A background daemon in C with no external dependencies. It parses source trees for `TODO`, `FIXME`, and `HACK` comments, serving a fast, searchable web dashboard on localhost. It scans large codebases like the SQLite3 tree in a few seconds using raw POSIX directory streams, Berkeley sockets, and a vanilla JS UI.
 
-#### 3) [todo](https://github.com/debuggerdragon311/todo)
-A C daemon with no dependencies. It scans your code for `TODO`, `FIXME` and `HACK`, then serves a searchable dashboard on localhost. POSIX sockets, plain JS frontend.
+#### 3) [aerobook](https://github.com/debuggerdragon311/aerobook)
+A reservation and inventory management platform written in Java. It coordinates concurrent bookings across flights, hotels, and cargo shipping, using database locks and transactional state checks to prevent double-booking during checkout spikes.
 
-#### 4) [aerobook](https://github.com/debuggerdragon311/aerobook)
-A Java booking platform that handles inventory locks across flights, hotels, and cargo.
-
+#### 4) [mgit](https://github.com/debuggerdragon311/mgit) (Archived)
+A Git implementation written in Rust without using `libgit2`. It handles loose object storage, blob, tree, and commit serialization, SHA hashing, index staging, and graph traversal. I built it to understand Git's binary disk format and DAG internals. (Completed learning reference, no longer maintained.)
 
 ### What I Work With
 
-- **Languages:** Rust, Zig, Go, C, C++, Java, Python
-- **Systems & tooling:** POSIX, OS runtimes, LSP, CLI tools, memory and cache management
-- **Automation & backend:** Playwright, headless scrapers, FastAPI, Go HTTP services, local LLMs (Ollama)
-
+- **Languages:** C, C++, Rust, Zig, Go, Python, Java
+- **Runtimes & Systems:** POSIX, bytecode VMs, AST traversal, memory and cache layout, Linux internals
+- **DevOps & Infrastructure:** GitHub Actions CI/CD pipelines, Docker, Linux build systems (Make, CMake, Cargo), Nginx reverse proxies
+- **ML & Compute:** Local model runtimes (Ollama, llama.cpp), inference benchmarking, native extension bindings
 
 ### Right Now
 
-- Building **[aerobook](https://github.com/debuggerdragon311/aerobook)**, a Java-based booking & reservation platform handling inventory locks across flights, hotels, and cargo.
-- Implementing `lox` in C and reading through `rustc`.
-
+- Working on **[aerobook](https://github.com/debuggerdragon311/aerobook)** to benchmark inventory locks under concurrent checkout loads.
+- Writing a tree-walk and bytecode `lox` interpreter in C and reading through `cpython` and `rustc`.
 
 ### Writings
 
-I write notes and articles on the tools and internals I explore:
+I take notes and write short posts on tools and internals:
 - **Read online:** [debuggerdragon311.github.io/writings](https://debuggerdragon311.github.io/writings/)
 
+### Work & Consulting
 
-### Freelance
+I take select technical contracts for teams and open-source infrastructure:
 
-I take a few contract projects for teams and startups:
+- Systems utilities, CLI tools, and runtime optimizations (Rust, C, Go, Zig)
+- Multi-platform CI/CD pipelines, native packaging, and build-system tooling
+- Profiling memory bottlenecks, debugging native crashes, and C/Rust extension bindings
+- Local ML inference pipeline setup and backend integration
 
-- Custom CLI tools and internal utilities (Rust, Go, Zig)
-- Scraping and automation, including sites with bot protection
-- Small backend services, background daemons, local AI agent setups
-- Profiling slow pipelines, auditing legacy code, rewriting bottlenecks
+---
 
-Email me: **[soumyajit@zelkyr.dev](mailto:soumyajit@zelkyr.dev)** or **[ayushkantibala2020@gmail.com](mailto:ayushkantibala2020@gmail.com)**
+<div align="center">
+
+  <sub>
+    <a href="https://debuggerdragon311.github.io/writings/">Website</a> &nbsp;&bull;&nbsp;
+    <a href="https://www.linkedin.com/in/soumyajit-bala-337776361/">LinkedIn</a> &nbsp;&bull;&nbsp;
+    <a href="https://x.com/DebuggerDragon_">X</a> &nbsp;&bull;&nbsp;
+    <a href="https://leetcode.com/u/god311/">LeetCode</a>
+  </sub>
+
+</div>
