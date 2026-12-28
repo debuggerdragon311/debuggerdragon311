@@ -3,7 +3,7 @@
 # Soumyajit Bala
 
 **Systems, Compilers & Infrastructure**  
-Working on language runtimes, developer tooling, and low-level software in C, Rust, Go and Python.
+Working on language runtimes, developer tooling, and low-level software in C, Rust and Python.
 
 </div>
 
@@ -13,6 +13,8 @@ I read a lot of source code. If I use a tool every day, I usually end up digging
 
 ### Contributions
 
+* **[CPython](https://github.com/python/cpython)**
+  * [#164706](https://github.com/python/cpython/pull/164706): Fixed memory safety crash (`type-crash`) in `Element.__setstate__` caused by re-entrant dictionary mutation.
 * **[Forgejo](https://codeberg.org/forgejo)**
   * [#1837](https://codeberg.org/forgejo/docs/pulls/1837): Fixed Nginx subpath reverse-proxy routing to prevent percent-encoded slashes (`%2F`) from being prematurely decoded into 404 errors, configuring `merge_slashes off` and routing with `$request_uri`.
   * [#1836](https://codeberg.org/forgejo/docs/pulls/1836): Updated dependency automation configuration and migration paths for Renovate tooling.
@@ -21,7 +23,7 @@ I read a lot of source code. If I use a tool every day, I usually end up digging
 * **[phasespace-labs/palinode](https://github.com/phasespace-labs/palinode)**
   * [#45](https://github.com/phasespace-labs/palinode/pull/45): Replaced shell-reliant `os.system` calls with parameterized `subprocess.run` for safer test execution.
 
-I also follow, test, and participate in discussions and issue triage across editor, language, and runtime projects like Zed, Lapce, and Rux.
+I also follow, test, and participate in discussions and issue triage across editor, language, and runtime projects like rust-analyzer, Zed, Lapce, and Rux.
 
 ### Projects
 
@@ -39,7 +41,7 @@ A Git implementation written in Rust without using `libgit2`. It handles loose o
 
 ### What I Work With
 
-- **Languages:** C, C++, Rust, Zig, Go, Python, Java
+- **Languages:** C, Rust, Python, Java
 - **Runtimes & Systems:** POSIX, bytecode VMs, AST traversal, memory and cache layout, Linux internals
 - **DevOps & Infrastructure:** GitHub Actions CI/CD pipelines, Docker, Linux build systems (Make, CMake, Cargo), Nginx reverse proxies
 - **ML & Compute:** Local model runtimes (Ollama, llama.cpp), inference benchmarking, native extension bindings
@@ -53,17 +55,6 @@ A Git implementation written in Rust without using `libgit2`. It handles loose o
 
 I take notes and write short posts on tools and internals:
 - **Read online:** [debuggerdragon311.github.io/writings](https://debuggerdragon311.github.io/writings/)
-
-### Work & Consulting
-
-I take select technical contracts for teams and open-source infrastructure:
-
-- Systems utilities, CLI tools, and runtime optimizations (Rust, C, Go, Zig)
-- Multi-platform CI/CD pipelines, native packaging, and build-system tooling
-- Profiling memory bottlenecks, debugging native crashes, and C/Rust extension bindings
-- Local ML inference pipeline setup and backend integration
-
----
 
 <div align="center">
 
