@@ -13,8 +13,8 @@ I read a lot of source code. If I use a tool every day, I usually end up digging
 
 ### Contributions
 
-* **[CPython](https://github.com/python/cpython)**
-  * [#164706](https://github.com/python/cpython/pull/164706): Fixed memory safety crash (`type-crash`) in `Element.__setstate__` caused by re-entrant dictionary mutation.
+<!-- * **[CPython](https://github.com/python/cpython)**
+  * [#164706](https://github.com/python/cpython/pull/164706): Fixed memory safety crash (`type-crash`) in `Element.__setstate__` caused by re-entrant dictionary mutation. -->
 * **[Forgejo](https://codeberg.org/forgejo)**
   * [#1837](https://codeberg.org/forgejo/docs/pulls/1837): Fixed Nginx subpath reverse-proxy routing to prevent percent-encoded slashes (`%2F`) from being prematurely decoded into 404 errors, configuring `merge_slashes off` and routing with `$request_uri`.
   * [#1836](https://codeberg.org/forgejo/docs/pulls/1836): Updated dependency automation configuration and migration paths for Renovate tooling.
